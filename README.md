@@ -308,7 +308,6 @@ Grouped by topic, newest first within each topic.
 
 ### Independent researchers
 
-
 - [0xacb](https://0xacb.com)
 - [Adham Sayed (doosec101)](https://medium.com/@adhaamsayed3)
 - [Ahmad A Abdulla](https://medium.com/@ahmadaabdulla)
