@@ -302,10 +302,12 @@ Grouped by topic, newest first within each topic.
 - [Critical Thinking Bug Bounty Podcast (HackerNotes)](https://blog.criticalthinkingpodcast.io)
 - [InfoSec Write-ups](https://infosecwriteups.com)
 - [Intigriti Blog](https://blog.intigriti.com)
+- [Keiko Bug Bounty Self-Hosted Program](https://github.com/keiko-research/Bug-Bounty-SelfHosted-Program) - Self-hosted programs with reward tables, each verified on its official page.
 - [PortSwigger Research](https://portswigger.net/research)
 - [YesWeHack Blog](https://www.yeswehack.com/blog)
 
 ### Independent researchers
+
 
 - [0xacb](https://0xacb.com)
 - [Adham Sayed (doosec101)](https://medium.com/@adhaamsayed3)
